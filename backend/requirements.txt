@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+openai>=1.50
+mcp==1.6.0
+postgres-mcp>=0.3.0
+python-dotenv
+# fastapi["standard"]
+langchain-mcp-adapters==0.0.8
+langgraph==0.3.30
+langchain-openai==0.3.13
+langchain==0.3.30
